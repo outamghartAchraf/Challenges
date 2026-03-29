@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Color Changer</title>
+  <link rel="stylesheet" href="challenge.css">
+</head>
+<body>
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Changeur de couleur de fond</h1>
+<section>
+      <h1>Changer la couleur  </h1>
+  <button id="btn">Changer Couleur</button>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Compteur Simple</h1>
+
+<section >
+ <div>
+          <h1 id="count">0</h1>
+<button id="inc">+</button>
+<button id="dec">-</button>
+<button id="reset">Reset</button>
+ </div>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Afficher la saisie</h1>
+
+
+<section>
+   
+  <div>
+        <input type="text" id="input">
+<p id="output"></p>
+  </div>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Toggle de classe </h1>
+
+<section >
+    <div>
+        <button id="toggle">Toggle Theme</button>
+
+<div id="card" class="card">
+  Card Content
+</div>
+    </div>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Générateur de citations</h1>
+
+<section >
+    <div>
+      <p id="quote">Click to generate quote</p>
+<button id="quoteBtn">New Quote</button>
+    </div>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Multi-step Form Formulaire par étapes</h1>
+
+<section >
+    <div>
+        <div class="step active">Step 1<br><input placeholder="Name"></div>
+<div class="step">Step 2<br><input placeholder="Email"></div>
+<div class="step">Step 3<br><input placeholder="Password"></div>
+
+<button id="prev">Prev</button>
+<button id="next">Next</button>
+    </div>
+</section>
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Générateur de mot de passe</h1>
+
+<section>
+  <div>
+  <input type="number" id="length" placeholder="Length">
+<label><input type="checkbox" id="upper"> Uppercase</label>
+<label><input type="checkbox" id="number"> Numbers</label>
+<label><input type="checkbox" id="symbol"> Symbols</label>
+
+  <button id="generate">Generate</button>
+ <p id="result"></p>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Compteur de caractères Twitter style)</h1>
+
+<section>
+  <div>
+ <textarea id="text" maxlength="300"></textarea>
+<p id="counts">0 / 280</p>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+<div id="stars">
+  <span>★</span>
+  <span>★</span>
+  <span>★</span>
+  <span>★</span>
+  <span>★</span>
+</div>
+<p id="rating">0</p>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+<div class="todo">
+  <h2>To-Do List</h2>
+  <input id="taskInput" placeholder="Add task..." />
+  <button id="addBtn">Add</button>
+  <ul id="list"></ul>
+</div>
+  </div>
+</section>
+
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+ <div class="search-box">
+  <input id="search" placeholder="Search..." />
+
+  <div class="name">Achraf</div>
+  <div class="name">Mohamed</div>
+  <div class="name">Sara</div>
+  <div class="name">Youssef</div>
+</div>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+<div class="chrono">
+  <h2 id="time">0:0:0</h2>
+  <button onclick="start()">Start</button>
+  <button onclick="stop()">Stop</button>
+  <button onclick="reset()">Reset</button>
+</div>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+ 
+    <button id="open">Open Modal</button>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="close">&times;</span>
+    <p>Hello  This is a modal</p>
+  </div>
+</div>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+<div class="tabs">
+  <button class="tab">Tab 1</button>
+  <button class="tab">Tab 2</button>
+  <button class="tab">Tab 3</button>
+</div>
+
+<div class="content">Content 1</div>
+<div class="content" style="display:none;">Content 2</div>
+<div class="content" style="display:none;">Content 3</div>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+<div class="tabs">
+  <button class="tab">Tab 1</button>
+  <button class="tab">Tab 2</button>
+  <button class="tab">Tab 3</button>
+</div>
+
+<div class="content">Content 1</div>
+<div class="content" style="display:none;">Content 2</div>
+<div class="content" style="display:none;">Content 3</div>
+  </div>
+</section>
+
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+ <div class="calc">
+  <input id="calc" readonly />
+
+  <div>
+    <button onclick="append('1')">1</button>
+    <button onclick="append('2')">2</button>
+    <button onclick="append('3')">3</button>
+    <button onclick="append('+')">+</button>
+  </div>
+
+  <div>
+    <button onclick="append('4')">4</button>
+    <button onclick="append('5')">5</button>
+    <button onclick="append('6')">6</button>
+    <button onclick="append('-')">-</button>
+  </div>
+
+  <div>
+    <button onclick="append('7')">7</button>
+    <button onclick="append('8')">8</button>
+    <button onclick="append('9')">9</button>
+    <button onclick="append('*')">*</button>
+  </div>
+
+  <div>
+    <button onclick="append('0')">0</button>
+    <button onclick="clearCalc()">C</button>
+    <button onclick="calculate()">=</button>
+    <button onclick="append('/')">/</button>
+  </div>
+</div>
+  </div>
+</section>
+
+
+<h1 style="background-color: rgb(20, 115, 115); width: 100%; color: white;">Système de notation par étoiles </h1>
+
+<section>
+  <div>
+ <div class="form">
+  <input id="email" placeholder="Email" />
+  <p id="emailError"></p>
+
+  <input id="password" type="password" placeholder="Password" />
+  <p id="passError"></p>
+</div>
+  </div>
+</section>
+
+
+  <script src="challenges.js"></script>
+</body>
+</html>
